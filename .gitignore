@@ -1,0 +1,65 @@
+# Laravel .gitignore
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.*.php
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Composer
+/vendor
+composer.phar
+
+# NPM
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Laravel
+/bootstrap/cache/
+/storage/logs/
+/storage/app/
+/public/storage
+/public/hot
+
+# Cache
+.cache/
+.phpunit.result.cache
+.php-cs-fixer.cache
+
+# Test coverage
+/coverage
+
+# Build
+/build
+/dist
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+Thumbs.db
+.DS_Store
+
+# Sensitive
+*.pem
+*.key
+*.crt
+*.pfx
+
+# Application specific
+direct-api-test.php
+steadfast-test.php
+*.log
+
+# Deployment files
+deploy-files/
+*.zip
